@@ -11,3 +11,7 @@
 - [Overview](Home#hw2-overview)
 - [What I learned](Home#hw2-learned)
 - [More detail](Home#hw2-detail)
+
+**Maintenance**
+- [Status and navigation](Wiki-Status-and-Navigation)
+- [Metadata audit](Wiki-Metadata-Audit)
